@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saroj Gumanju</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+
+</head>
+<body>
+    <section class="sub-header5">
+        <nav>
+        <div class="navbar" id="navb">
+            <i class="fa fa-times" onclick="hidemenu()"></i>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+            <i class="fa fa-bars 1" onclick="showmenu()"></i>
+        </nav>
+        <h1>Contact me</h1>
+
+    </section>
+    
+    <script>
+        var navb= document.getElementById("navb");
+
+        function showmenu(){
+            navb.style.right ="0";
+        }
+        function hidemenu(){
+            navb.style.right ="-210px";
+        }
+    </script>
+
+    <!-- --------------------------------------------------------------------------------------- -->
+
+    <section class="location">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3533.733410050406!2d85.4016144749215!3d27.66371862741546!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb1a82f84cde6b%3A0xdfb1a6c5964af9b7!2sKatunje%20Police%20Station!5e0!3m2!1sen!2snp!4v1705165604954!5m2!1sen!2snp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    </section>
+
+    <section class="contact">
+
+        <div class="row">
+            <div class="contact-col">
+                <i class="fa fa-home"></i>
+                <span>
+                    <h4>Katunje-5, Suryabinayak</h4>
+                    <p>Near Katunje Police Station</p>
+                </span>
+            </div>
+            <div class="contact-col">
+                <i class="fa fa-mobile"></i>
+                <span>
+                    <h4>+977 9861250274</h4>
+                    <p>Feel free to contact any time.</p>
+                </span>
+            </div>
+            <div class="contact-col">
+                <a href="mailto:sarogumanju107@gmail.com"><i class="fa fa-envelope"></i></a>
+                <span>
+                    <h4>sarojgumanju107@gmail.com</h4>
+                    <p>Email us your query.</p>
+                </span>
+            </div>
+        </div>
+
+        <div class="contact-col">
+            <form action="">
+                <input type="text" name="name" placeholder="Enter Your Name" required>
+                <input type="email" name="email" placeholder="Enter emailadfress" required>
+                <input type="text" name="subject" placeholder="Enter Your subject" required>
+                <textarea rows="10" name="message" placeholder="Message"></textarea>
+                <button type="submit" class="hero-btn">Send message</button>
+            </form>
+           
+        </div>
+    </section>
+
+    
+<section class="footer">
+    
+    <div class="copyright"><p><i class="fa fa-copyright"></i>2023 copyright:sarojgumanju.com</p></div>
+
+</section>
+
+
+</body>
+</html>
